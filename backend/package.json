@@ -1,0 +1,21 @@
+{
+  "name": "zijin-compliance-backend",
+  "version": "1.0.0",
+  "private": true,
+  "description": "紫金矿业跨境合规文本采集平台 - Node.js 后端 + SQLite 数据库",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "node --watch index.js",
+    "seed": "node seed.js"
+  },
+  "engines": {
+    "node": ">=22.5.0"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.21.2",
+    "jsonwebtoken": "^9.0.2"
+  }
+}

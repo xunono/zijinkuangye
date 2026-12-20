@@ -1,0 +1,17 @@
+{
+  "name": "zijin-cross-border-compliance-platform",
+  "version": "1.0.0",
+  "private": true,
+  "description": "紫金矿业跨境合规文本采集可视化平台 - React + Node.js + SQLite 前后端分离项目",
+  "scripts": {
+    "install:all": "npm install --prefix backend && npm install --prefix frontend",
+    "build": "npm run build --prefix frontend",
+    "start": "npm start --prefix backend",
+    "dev:server": "npm run dev --prefix backend",
+    "dev:client": "npm run dev --prefix frontend",
+    "seed": "python backend/generate_db.py"
+  },
+  "engines": {
+    "node": ">=22.5.0"
+  }
+}
